@@ -1,0 +1,24 @@
+webcam_id: 0
+model_id: yolov8x-pose-640
+inference_interval_sec: 1.0
+confidence_threshold: 0.5
+
+scoring:
+  weights:
+    neck: 0.30
+    symmetry: 0.15
+    tilt: 0.10
+    distance: 0.15
+    hunch: 0.20
+    wrist: 0.10
+
+notifications:
+  min_nudge_interval_sec: 300
+  poor_posture_threshold: 50
+  break_reminder_min: 90
+
+dashboard:
+  port: 8050
+
+database:
+  path: data/ergovision.db
